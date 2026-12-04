@@ -3,7 +3,7 @@ public interface MyMap<K, V> {
 
   void setItem(K key, V value);
 
-  void removeItem(K key);
+  V removeItem(K key);
 
   boolean contains(K key);
 
